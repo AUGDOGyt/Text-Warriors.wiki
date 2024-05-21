@@ -1,6 +1,7 @@
 Version History:
 
 V0.1:
+
 4 Room types added to the gameplay
 
 expanded story
@@ -10,11 +11,13 @@ expanded story
 Combat system undeveloped
 
 V0.2:
+
 3 new rooms added to gameplay
 
 Combat system starting development, Skeleton combat almost completed(expected in sub version 0.3.1)
 
 V0.3:
+
 2 new materials: Steel and Mythril
 2 new attributes: Silent and Rusty
 3 new weapon types: Dagger, Staff, Claymore
@@ -22,4 +25,5 @@ V0.3:
 General bug fixes and optimizations
 
 V0.3.1:
+
 idk coming later today ig
