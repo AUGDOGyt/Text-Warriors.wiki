@@ -26,4 +26,10 @@ General bug fixes and optimizations
 
 V0.3.1:
 
-idk coming later today ig
+3 new weapon types added:
+
+mace-high damage low block
+
+cross bow-high damage, no magic, decent block
+
+New easter eggs can be found depending on your name
