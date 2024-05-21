@@ -24,7 +24,7 @@ V0.3:
 
 General bug fixes and optimizations
 
-V0.3.1:
+V0.3.1:(releasing later today)
 
 3 new weapon types added:
 
