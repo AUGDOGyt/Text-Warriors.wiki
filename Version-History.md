@@ -32,4 +32,8 @@ mace-high damage low block
 
 cross bow-high damage, no magic, decent block
 
+Halbred good all-rounder
+
 New easter eggs can be found depending on your name
+
+New legendary weapons available to loot at 5% chance
