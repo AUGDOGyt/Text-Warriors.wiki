@@ -45,3 +45,23 @@ cross bow-high damage, no magic, decent block
 Halbred good all-rounder
 
 New legendary weapons available to loot at 5% chance
+
+V0.?:
+
+in development
+
+V1.0:(development goals)
+
+First Full Release!!
+Expect in June or July
+
+50 rooms!
+3 bosses!
+Fleshed out combat system!
+
+15 weapon types!
+15 Material Types!
+20 attributes!
+Random Legendary Weapons(no 2 will ever be the same)
+Somewhat decent story lol
+actually figure out how to make the game launchable ;-;
