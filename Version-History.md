@@ -46,6 +46,13 @@ Halbred good all-rounder
 
 New legendary weapons available to loot at 5% chance
 
+
+V0.3.2:
+
+
+BUG FIXES!!!!!
+
+
 V0.4:
 
 in development
