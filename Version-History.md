@@ -1,7 +1,7 @@
 Version History:
 
 
-V0.1:
+V0.1: 
 
 
 4 Room types added to the gameplay
@@ -47,15 +47,11 @@ Halbred good all-rounder
 New legendary weapons available to loot at 5% chance
 
 
-V0.3.2:
-
-
-BUG FIXES!!!!!
-
-
 V0.4:
 
-in development
+New Attributes: Blessed, cursed
+new rooms and new enemies
+Combat improvement
 
 V1.0:(development goals)
 
@@ -68,7 +64,7 @@ Expect in June or July
 
 Fleshed out combat system!
 
-15 weapon types!
+15 weapon types! (Goal Reached V0.3.1)
 
 15 Material Types!
 
